@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "PowerHub",
+  title: "S.BeweGesund",
   description: "Fittness app",
 };
 
